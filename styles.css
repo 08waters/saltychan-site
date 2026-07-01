@@ -197,7 +197,7 @@ textarea {
   max-width: 420px;
   height: auto;
   object-fit: cover;
-  border-radius: 2rem;
+  border-radius: 0;
   box-shadow: var(--shadow);
 }
 
@@ -222,7 +222,7 @@ textarea {
   gap: 1rem;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 1.5rem;
+  border-radius: 0;
   overflow: hidden;
   box-shadow: var(--shadow);
 }
@@ -234,11 +234,11 @@ textarea {
 }
 
 .project-image-1 {
-  background-image: url('upasakay.png');
+  background-image: url('images/upasakay.png');
 }
 
 .project-image-2 {
-  background-image: url('thefinalstring.png');
+  background-image: url('images/thefinalstring.png');
 }
 
 body.caster-mode .project-image-1 {
@@ -286,7 +286,7 @@ body.caster-mode .project-image-1 {
   gap: 1rem;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 1.5rem;
+  border-radius: 0;
   padding: 2rem;
   box-shadow: var(--shadow);
 }
@@ -300,7 +300,7 @@ body.caster-mode .project-image-1 {
 .contact-form textarea {
   width: 100%;
   border: 1px solid rgba(29, 75, 66, 0.26);
-  border-radius: 0.9rem;
+  border-radius: 0;
   padding: 1rem 1.1rem;
   background: var(--surface-secondary);
   color: var(--text);
