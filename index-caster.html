@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>saltychan - caster mode</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="caster-mode">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index-caster.html" class="brand">saltychan</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index-caster.html">home</a>
+        <a href="#projects">projects</a>
+        <a href="#contact">contact</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">dark</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">jason john bisuela</p>
+          <h1>saltychan</h1>
+          <p class="hero-text">welcome to caster mode~ staying in the hole in the wall for too long could lead to madness so here's another thing i also do!</p>
+          <div class="hero-actions">
+            <a href="#projects" class="button">view projects</a>
+            <a href="#contact" class="button button-secondary">contact me</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-label="Profile illustration">
+          <picture>
+            <source srcset="castermode-profile.jpg" type="image/jpeg" />
+            <img src="profile-placeholder.svg" alt="Profile placeholder" class="hero-avatar" />
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">projects</p>
+          <h2>recent work</h2>
+          <p>been there, done that</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-image project-image-1"></div>
+            <div class="project-content">
+              <h3>CESAFI Esports League</h3>
+              <p>joined in season 4, my first big casting gig since i started casting during school intramurals.</p>
+              <a class="project-link" href="https://www.youtube.com/live/h6idyweom7s?si=T_0RjabeKN3fsMyu">grand finals vod</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">get in touch</p>
+          <h2>contact</h2>
+          <p>whatever buisness got you here, you can talk about it through here!</p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+
+          <button type="submit" class="button">Send message</button>
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="button button-secondary" href="index.html" data-site-mode="standard">standard mode</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
